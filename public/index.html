@@ -528,6 +528,14 @@
       /* post fixo: logo inteiro, sem cortar */
     .novidades .novidade-logo img { aspect-ratio: 1536 / 462; object-fit: contain; background: #F3EEE2; padding: 12px; }
     .novidade-status { font-weight: 700; color: var(--vermelho); }
+    /* ---------- Novidades: Natal que Acolhe 2026 (chapéu e lista "Como ajudar") ---------- */
+    .novidades .novidade-chapeu { font: 700 .82rem var(--corpo); letter-spacing: .08em; text-transform: uppercase; color: #C01E36; margin-top: 10px; }
+    .novidades .novidade-ajuda { list-style: none; display: grid; gap: 14px; max-width: 62ch; }
+    .novidades .novidade-ajuda li { border-top: 2px solid var(--preto); padding-top: 10px; line-height: 1.6; }
+    .novidades .novidade-ajuda strong { display: block; font-family: "Sairo Serifa", "Fraunces", Georgia, serif; font-size: 1.2rem; line-height: 1.2; margin-bottom: 4px; color: #225C3B; }
+    .novidades .novidade-botoes { display: flex; flex-wrap: wrap; gap: 12px; }
+    .novidades .novidade-botoes .botao.vermelho { background: #C01E36; color: #fff; }
+    .novidades .novidade-botoes .botao.vermelho:hover { background: var(--laranja); color: var(--preto); }
     /* ---------- Novidades: manchetes em botões, uma notícia aberta por vez ---------- */
     .manchetes { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 30px; }
     .manchete { font: 700 .9rem/1.3 var(--corpo); padding: 8px 16px; border: 2px solid var(--preto); border-radius: 18px 8px 18px 8px;
@@ -537,23 +545,6 @@
     .manchete[aria-selected="true"] { background: var(--amarelo); transform: rotate(-1deg); }
     .manchete:focus-visible { outline: 3px solid var(--preto); outline-offset: 3px; }
     .novidades .novidade[hidden] { display: none !important; }
-    /* ---------- Cozinha Solidária: recorte de jornal colado com fita ---------- */
-    .novidades #cozinha-solidaria { position: relative; background: #FFFDF6; border: 2px solid var(--preto); border-radius: 2px;
-      padding: 34px 34px 30px; margin: 18px 10px 40px 0; transform: rotate(-.6deg); box-shadow: 10px 10px 0 var(--vermelho); }
-    .novidades #cozinha-solidaria::before { content: ""; position: absolute; top: -14px; left: 46%; width: 120px; height: 28px;
-      background: rgba(247, 184, 39, .82); border-left: 2px dotted rgba(0,0,0,.18); border-right: 2px dotted rgba(0,0,0,.18); transform: rotate(3deg); }
-    .novidades #cozinha-solidaria .novidade-logo img { border: 2px solid var(--preto); }
-    .novidades #cozinha-solidaria figcaption { font-size: .78rem; font-style: italic; color: #555; margin-top: 6px; }
-    .novidades #cozinha-solidaria .etiqueta { background: var(--verde-profundo); color: var(--fundo); }
-    .novidades #cozinha-solidaria .novidade-status { display: inline-block; padding: 2px 12px; border: 2px dashed var(--vermelho);
-      border-radius: 6px; text-transform: uppercase; letter-spacing: .06em; font-size: .78rem; color: #A8321F; transform: rotate(-4deg); }
-    .novidades #cozinha-solidaria h3 { border-top: 1px solid var(--preto); padding-top: 12px; }
-    .novidades #cozinha-solidaria .botao { background: var(--verde-profundo); color: var(--fundo); }
-    .novidades #cozinha-solidaria .botao:hover { background: var(--laranja); color: var(--preto); }
-    @media (max-width: 800px) {
-      .novidades #cozinha-solidaria { padding: 26px 18px 22px; margin: 16px 8px 32px 0; transform: rotate(-.4deg); box-shadow: 7px 7px 0 var(--vermelho); }
-      .novidades #cozinha-solidaria::before { width: 90px; left: 38%; }
-    }
   </style>
 </head>
 <body>
@@ -763,18 +754,29 @@
         <p class="intro">Relatos das ações da Sairó e notícias do que acontece por aqui.</p>
       </div>
       <div id="novidades-extra"></div>
-      <article class="novidade" id="cozinha-solidaria">
-        <figure class="novidade-foto novidade-logo"><img src="/assets/img/cozinha-solidaria.jpg" alt="Logo da Cozinha Solidária: um coração vermelho com uma panela e as palavras Cozinha solidária" loading="lazy" width="1536" height="462"><figcaption>Logo da Cozinha Solidária, novo movimento da Sairó.</figcaption></figure>
+      <article class="novidade" id="natal-que-acolhe-2026">
+        <figure class="novidade-foto novidade-logo"><img src="/assets/img/natal-que-acolhe.jpg" alt="Logo do Natal que Acolhe" loading="lazy" width="768" height="231"></figure>
         <div class="meta">
           <span class="etiqueta">Cuidado</span>
-          <span class="novidade-status">Em construção</span>
+          <span class="etiqueta">Mobilização</span>
+          <span class="novidade-status">Arrecadação aberta</span>
         </div>
-        <h3>Cozinha Solidária: um movimento que está nascendo</h3>
-        <p class="abertura">A Sairó está dando os primeiros passos de um novo movimento: a Cozinha Solidária. A ideia é organizar, todo mês, uma arrecadação de alimentos e levar comida a pessoas em situação de vulnerabilidade no nosso território.</p>
-        <p>Ela nasce do que aprendemos no Natal que Acolhe: quando muita gente se junta, a comida chega a mais mesas. Agora, o desafio é fazer esse gesto virar rotina, e não só uma ação de fim de ano.</p>
-        <p>Para a Sairó, cuidado começa por garantir o básico com dignidade. E mobilização é isso: vizinhos, voluntários e parceiros dividindo o que têm para que ninguém fique de fora.</p>
-        <p>Ainda estamos definindo como tudo vai funcionar: os pontos de arrecadação, os alimentos que vamos receber e a melhor forma de chegar a quem mais precisa. Quer construir esse movimento com a gente desde o começo?</p>
-        <a class="botao" href="#contato">Fale com a gente</a>
+        <h3>Natal que Acolhe 2026: a 2ª edição já começou</h3>
+        <p class="abertura">Desde 3 de dezembro, a Sairó está arrecadando alimentos e dinheiro para a 2ª edição do Natal que Acolhe. A meta é levar cerca de 200 quentinhas a pessoas do nosso território, com entrega prevista para 27 de dezembro.</p>
+        <p>Em 2025, a primeira edição nasceu pequena: quentinhas, kits de alimento, pontos de arrecadação e muita gente junta. Este ano, queremos chegar a mais mesas.</p>
+        <p>No cardápio: frango, arroz, feijão, macarrão e salada. Tudo o que entrar nas ações abaixo vai para o Natal que Acolhe.</p>
+        <p class="novidade-chapeu">Como ajudar</p>
+        <ul class="novidade-ajuda">
+          <li><strong>Oráculo Solidário</strong>Um jogo de oráculo com a casa espiritual parceira, presencial ou online. Cada jogo custa R$ 25 ou 2 kg de alimentos não perecíveis e traz uma pergunta com resposta completa e um aconselhamento geral. Quem paga em alimento entrega no Beco do Amor, 315.</li>
+          <li><strong>Apadrinhe uma cesta</strong>Você paga uma cesta inteira ou meia cesta, e o seu nome vai num bilhete junto com ela. Se a família aceitar, ela tira uma foto: assim você sabe para quem foi, e ela sabe de quem veio.</li>
+          <li><strong>Bazar solidário</strong>Roupas, calçados e objetos doados, em bom estado, vendidos a preço baixo, com pagamento em dinheiro ou alimento. Data e local em breve.</li>
+          <li><strong>Almoço solidário</strong>O time prepara um prato e vende num dia marcado, com tíquetes antecipados. Todo o lucro vai para a campanha. Data e prato em breve.</li>
+        </ul>
+        <p>Quer jogar o oráculo, apadrinhar uma cesta ou ajudar no dia da entrega? Fale com a gente.</p>
+        <div class="novidade-botoes">
+          <a class="botao vermelho" href="#contato">Quero ajudar</a>
+          <a class="botao" href="#apoie">Apoie com Pix</a>
+        </div>
       </article>
     </div>
   </section>
